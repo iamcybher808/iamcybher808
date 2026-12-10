@@ -2,7 +2,15 @@
 
 <p align="center"> <img width="480" height="480" alt="giphy" src="https://github.com/user-attachments/assets/af836f65-f23e-4b73-b123-5973ccd89c46" />
 
-##  Navigation.exe
+## 🏆 Certifications & Credentials
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20ce-EA2328?style=for-the-badge&logo=comptia&logoColor=white" alt="CompTIA Security+" />
+  <img src="https://img.shields.io/badge/Splunk-Certified%20Power%20User-00A3E0?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk Certified Power User" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals%20AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals" />
+</p>
+
+##  Navigation
 
 - [👩‍💻 Who Am I](#-who-am-i)
 - [🎯 My Mission](#-the-mission)
