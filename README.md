@@ -16,11 +16,11 @@
 I am a motivated cybersecurity professional with a strong **Blue Team focus**, specializing in:
 
 - Adversary Behavior Analysis
-- Email Security
 - Detection Engineering
+- Email Security
+- Security Monitoring & Response
 - Threat Hunting
 - Threat Research
-- Security Monitoring & Response
 
 My passion lies in developing scalable detection capabilities, identifying adversary behaviors, and strengthening an organization's security posture.
 
