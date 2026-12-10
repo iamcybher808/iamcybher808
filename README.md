@@ -97,7 +97,7 @@ Explore my hands-on work, technical investigations, detection development, and s
 <details>
 <summary><b>📚 Resources</b></summary>
 
-- https://github.com/iamcybher808/docs-findings
+- [Documented Resources](https://github.com/iamcybher808/docs-findings)
 
 </details>
 
