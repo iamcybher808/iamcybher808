@@ -1,5 +1,3 @@
-## Hi there, IAMCY 👋
+## Hi there, IAMCY. Welcome to my GitHub. 
 
-# Welcome to my Github
-
-<div style="width:100%;height:0;padding-bottom:100%;position:relative;"><iframe src="https://giphy.com/embed/GNNwrch6eoXuTs2uLo" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/meme-memes-this-is-fine-GNNwrch6eoXuTs2uLo">via GIPHY</a></p>
+<img width="450" height="450" alt="This Is Fine GIF by PERFECTL00P" src="https://github.com/user-attachments/assets/427c11e4-2e77-4ed2-a66a-a56f5597f55d" />
