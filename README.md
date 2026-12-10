@@ -65,32 +65,31 @@ A collection of technical walkthroughs, research, lessons learned, and cybersecu
 | Category | Description |
 |---|---|
 | 📝 Lab Walkthroughs | Hands-on technical demonstrations |
-| 🔬 Threat Research | Research into threats and adversary behavior |
-| 🛡️ Blue Team Notes | Defensive security concepts and techniques |
 | 📖 Blogs | Lessons learned and knowledge sharing |
+| 📚 Resources | Security concepts and techniques |
 
 ## 🔬 Projects
 
 Explore my hands-on work, technical investigations, detection development, and security research.
 
 <details>
-<summary><b>🛡️ Blue Team Projects</b></summary>
+<summary><b>📝 Lab Walkthroughs</b></summary>
 
-*Add project descriptions and repository links here.*
-
-</details>
-
-<details>
-<summary><b>🔍 Threat Hunting & Research</b></summary>
-
-*Add investigation write-ups and repository links here.*
+- [Blue Cape Security - Microsoft 365 Business Email Compromise (BEC) Investigation](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/e9552ba9fbc427233c3a1f5a6d8b6537bef09641b4ca6bab1808f39a3de6178b/BEC-Microsoft365UAL.md)
 
 </details>
 
 <details>
-<summary><b>🧪 Home Lab & Security Experiments</b></summary>
+<summary><b>📖 Blogs</b></summary>
 
-*Add lab documentation and screenshots here.*
+- [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md)
+
+</details>
+
+<details>
+<summary><b>📚 Resources</b></summary>
+
+- https://github.com/iamcybher808/docs-findings
 
 </details>
 
