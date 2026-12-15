@@ -98,6 +98,7 @@ Explore my hands-on work, technical investigations, detection development, and s
 <summary><b>📚 Resources</b></summary>
 
 - [Documented Resources](https://github.com/iamcybher808/docs-findings)
+- [Detection Engineering](https://github.com/iamcybher808/detection-eng-sources/blob/5c487020289f5a7c66765e2b1860610790e2bfa7/README.md)
 
 </details>
 
