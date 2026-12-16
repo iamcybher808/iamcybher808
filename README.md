@@ -91,6 +91,7 @@ Explore my hands-on work, technical investigations, detection development, and s
 <summary><b>📖 Blogs</b></summary>
 
 - [Compromising the Developer Workflow: Malicious Claude Code Extensions](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/5956cf2496c7393dd379843cd3bc798b85a9bdc810975b1e992de520724434b3/supply-chain-attack_claudecodeextension.md)
+- [Trusted but Deceived: Investigating the Microsoft 365 Spoofing Flaw](https://github.com/iamcybher808/lab-blog-walkthroughs/blob/11b50be379d4a4a155bb6778872e9d8976a16fdc1cbdbe53ca5b0e5eaf6a1cf7/microsoft365_spoofing_flaw.md)
 
 </details>
 
