@@ -131,7 +131,6 @@ Let's connect, collaborate, and continue learning together!
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/cwrigh/)
-[![Medium](https://img.shields.io/badge/Medium-%2312100E.svg?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@c.personalblog)
 
 **Stay curious. Think defensively. Hunt proactively.**
 
