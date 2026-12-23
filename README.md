@@ -98,8 +98,10 @@ Explore my hands-on work, technical investigations, detection development, and s
 <details>
 <summary><b>📚 Resources</b></summary>
 
+- [Azure Cloud](https://github.com/iamcybher808/azure-cloud-resources/blob/055c31c7124e11179b14fc3938bff463c8c411cb/README.md)
 - [Documented Resources](https://github.com/iamcybher808/docs-findings)
 - [Detection Engineering](https://github.com/iamcybher808/detection-eng-sources/blob/5c487020289f5a7c66765e2b1860610790e2bfa7/README.md)
+  
 
 </details>
 
