@@ -10,6 +10,17 @@
   <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals%20AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals" />
 </p>
 
+## 🛡️ Toolkit
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SIEM-Microsoft Defender-052FAD?style=flat-square&logo=ibm&logoColor=white" />
+  <img src="https://img.shields.io/badge/SIEM-Splunk-000000?style=flat-square&logo=splunk&logoColor=white" />
+  <img src="https://img.shields.io/badge/EDR-CrowdStrike-EC1C24?style=flat-square&logo=crowdstrike&logoColor=white" />
+  <img src="https://img.shields.io/badge/EDR-Microsoft%20Defender%20ATP-00A4EF?style=flat-square&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Threat%20Intel-VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Malware-Analysis%20%26%20RE-8B0000?style=flat-square" />
+</p>
+
 ##  Navigation
 
 - [👩‍💻 Who Am I](#-who-am-i)
