@@ -21,6 +21,10 @@
   <img src="https://img.shields.io/badge/Malware-Analysis%20%26%20RE-8B0000?style=flat-square" />
 </p>
 
+## Stats and Github Activity 
+
+[![Cy GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=iamcybher808&show_icons=true&theme=cobalt)](https://github.com/Pranesh-2005/github-readme-stats-fast)
+
 ##  Navigation
 
 - [👩‍💻 Who Am I](#-who-am-i)
