@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals%20AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals" />
 </p>
 
-## 🛡️ Toolkit
+## 🔧🧰 Toolkit
 
 <p align="center">
   <img src="https://img.shields.io/badge/SIEM-Microsoft Defender-052FAD?style=flat-square&logo=ibm&logoColor=white" />
